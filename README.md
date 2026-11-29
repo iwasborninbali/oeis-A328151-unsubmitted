@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted** (lab registry, 29 Nov 2026).
 
-- [A328151](https://oeis.org/A328151), Schoenfield's identities proved (D(2m^2) = D(m^2)): **candidate** (2026-11-13: repository built (core c5)). Certificate: partial.
+- [A328151](https://oeis.org/A328151), Schoenfield's identities proved (D(2m^2) = D(m^2)): **verified** (2026-11-29: the guide's own reading of proof.md and own finite check (29 Nov 2026 WITA); certificate complete). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
