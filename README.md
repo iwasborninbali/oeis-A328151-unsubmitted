@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted** (lab registry, 29 Nov 2026).
 
-- [A328151](https://oeis.org/A328151), Schoenfield's identities proved (D(2m^2) = D(m^2)): **verified** (2026-11-29: the guide's own reading of proof.md and own finite check (29 Nov 2026 WITA); certificate complete). Certificate: complete.
+- [A328151](https://oeis.org/A328151), Schoenfield's identities proved (D(2m^2) = D(m^2)): **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): follows from the classical doubling identity (Jacobi; Kronecker 1875; Dujella 2021; A063725, Oudra 2025); proofs of the two identities as st). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
