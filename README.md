@@ -1,7 +1,7 @@
 # OEIS A328151: Schoenfield's parity identities (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 3 Dec 2026).
+**OEIS status: not submitted** (lab registry, 4 Dec 2026).
 
 - [A328151](https://oeis.org/A328151), Schoenfield's identities proved (D(2m^2) = D(m^2)): **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): follows from the classical doubling identity (Jacobi; Kronecker 1875; Dujella 2021; A063725, Oudra 2025); proofs of the two identities as st). Certificate: complete.
 
